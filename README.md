@@ -22,11 +22,66 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+<html>
+<head>
+    <title>Smiley</title>
+    
+    <style>
+        body {
+            background-color: blue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
 
+        canvas {
+            border: 3px solid black;
+            background-color: white;
+        }
+    </style>
+
+</head>
+<body>
+
+    <canvas id="smile" height="600" width="600"></canvas>
+
+    <script>
+        var v = document.getElementById('smile');
+        var ctr = v.getContext('2d');
+
+        ctr.beginPath();
+        ctr.arc(300, 300, 100, 0, 2 * Math.PI);
+        ctr.fillStyle = "red";
+        ctr.fill();
+
+        ctr.beginPath();
+        ctr.arc(250, 290, 20, 0, 2 * Math.PI);
+        ctr.fillStyle = "black";
+        ctr.fill();
+
+        ctr.beginPath();
+        ctr.arc(300, 350, 20, 0, Math.PI);
+        ctr.fillStyle = "black";
+        ctr.fill();
+
+        ctr.beginPath();
+        ctr.arc(350, 290, 20, 0, 2 * Math.PI);
+        ctr.fillStyle = "black";
+        ctr.fill();
+
+        ctr.font = "25px Arial";
+        ctr.fillStyle = "black";
+        ctr.fillText("JEROFIN RENNET J",190, 100);
+        ctr.fillText("26014806", 250, 125);
+    </script>
+
+</body>
+</html>
 
 
 ## OUTPUT
 
+<img width="1920" height="1080" alt="Your paragraph text" src="https://github.com/user-attachments/assets/0f3504f7-a13e-4162-90b8-ee2cf808d90b" />
 
 
 ## RESULT
